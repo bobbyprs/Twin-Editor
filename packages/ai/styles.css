@@ -1,0 +1,67 @@
+/* @editor/ai — AI prompt block. */
+.ed-ai {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, var(--ed-accent) 40%, var(--ed-border));
+  border-radius: var(--ed-radius);
+  background: color-mix(in srgb, var(--ed-accent) 5%, var(--ed-bg));
+}
+.ed-ai__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ed-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.ed-ai__input {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  font: inherit;
+  color: var(--ed-fg);
+  background: var(--ed-bg);
+  border: 1px solid var(--ed-border);
+  border-radius: 4px;
+  padding: 8px;
+}
+.ed-ai__input:focus-visible {
+  outline: 2px solid var(--ed-focus-ring);
+}
+.ed-ai__actions {
+  display: flex;
+  gap: 6px;
+}
+.ed-ai__actions button {
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--ed-border);
+  border-radius: 4px;
+  background: var(--ed-surface);
+  color: var(--ed-fg);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ed-ai__actions button:first-child {
+  background: var(--ed-accent);
+  color: var(--ed-accent-fg);
+  border-color: var(--ed-accent);
+}
+.ed-ai__actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.ed-ai__actions button:focus-visible {
+  outline: 2px solid var(--ed-focus-ring);
+  outline-offset: 1px;
+}
+.ed-ai__output:empty {
+  display: none;
+}
+.ed-ai__output {
+  white-space: pre-wrap;
+  padding: 8px;
+  border-radius: 4px;
+  background: var(--ed-bg);
+}

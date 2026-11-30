@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Editor Playground</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#editor">Skip to editor</a>
+    <header class="pg-header">
+      <h1 class="pg-title">Editor <span>playground</span></h1>
+      <div class="pg-controls">
+        <label>Theme
+          <select id="theme">
+            <option value="auto">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="high-contrast">High contrast</option>
+          </select>
+        </label>
+        <label>AI
+          <select id="ai-provider">
+            <option value="demo">Demo (offline, no model)</option>
+            <option value="ollama">Ollama (localhost:11434)</option>
+          </select>
+        </label>
+        <label>Export
+          <select id="export">
+            <option value="">Choose…</option>
+            <option value="markdown">Markdown</option>
+            <option value="docx">Word (.docx)</option>
+            <option value="pdf">PDF (print)</option>
+            <option value="html-document">HTML</option>
+            <option value="json">JSON</option>
+          </select>
+        </label>
+        <button id="collab" type="button" aria-pressed="false">Multi-tab collaboration</button>
+      </div>
+    </header>
+    <main class="pg-main">
+      <section id="editor" class="pg-editor" aria-label="Document editor"></section>
+      <aside class="pg-side" aria-label="Comments">
+        <h2>Comments</h2>
+        <form id="comment-form" class="pg-comment-form">
+          <label for="comment-body">Comment on selection</label>
+          <textarea id="comment-body" rows="2" placeholder="Select text, then write…"></textarea>
+          <button type="submit">Add comment</button>
+        </form>
+        <ol id="threads" class="pg-threads"></ol>
+      </aside>
+    </main>
+    <footer class="pg-footer" aria-live="polite">
+      <span id="stats"></span>
+      <span id="perf"></span>
+      <span id="presence"></span>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

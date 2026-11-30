@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      lexical: { patterns: ["lexical", "@lexical/*"] }
+      yjs: { patterns: ["yjs", "y-*"] }
+      tooling: { patterns: ["turbo", "typescript", "vitest", "@vitest/*", "tsup", "@biomejs/*", "vite"] }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }

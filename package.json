@@ -1,0 +1,34 @@
+{
+  "name": "editor-monorepo",
+  "private": true,
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@11.5.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "playground": "pnpm --filter @editor/playground dev",
+    "changeset": "changeset",
+    "release": "turbo run build && changeset publish",
+    "size": "node scripts/check-size.mjs",
+    "licenses": "node scripts/check-licenses.mjs",
+    "e2e": "pnpm --filter @editor/playground e2e"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.8",
+    "@changesets/cli": "^3.0.3",
+    "@vitest/coverage-v8": "^5.1.1",
+    "jsdom": "^31.0.1",
+    "tsup": "^9.0.0",
+    "turbo": "^2.11.13",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  },
+  "type": "module"
+}

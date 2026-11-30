@@ -1,0 +1,293 @@
+/* @editor/blocks — consumes --ed-* tokens from @editor/core. */
+.ed-blk__btn {
+  min-width: 26px;
+  height: 26px;
+  padding: 0 8px;
+  border: 1px solid var(--ed-border);
+  border-radius: 4px;
+  background: var(--ed-surface);
+  color: var(--ed-fg);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ed-blk__input {
+  font: inherit;
+  font-size: 13px;
+  color: var(--ed-fg);
+  background: var(--ed-bg);
+  border: 1px solid var(--ed-border);
+  border-radius: 4px;
+  padding: 4px 8px;
+  box-sizing: border-box;
+}
+.ed-blk__btn:focus-visible,
+.ed-blk__input:focus-visible {
+  outline: 2px solid var(--ed-focus-ring);
+  outline-offset: 1px;
+}
+.ed-blk__tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 6px;
+}
+.ed-blk__status {
+  font-size: 13px;
+  color: var(--ed-fg-muted);
+}
+
+/* Mermaid */
+.ed-mermaid {
+  padding: 12px;
+  border: 1px solid var(--ed-border);
+  border-radius: var(--ed-radius);
+}
+.ed-mermaid__preview {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+.ed-mermaid__preview svg {
+  max-width: 100%;
+  height: auto;
+}
+.ed-mermaid__source,
+.ed-chart__csv {
+  width: 100%;
+  font-family: var(--ed-font-mono);
+}
+.ed-mermaid__fallback {
+  font-family: var(--ed-font-mono);
+  white-space: pre;
+}
+
+/* Kanban */
+.ed-kanban {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(200px, 1fr);
+  gap: 10px;
+  overflow-x: auto;
+}
+.ed-kanban__col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  border-radius: var(--ed-radius);
+  background: var(--ed-surface);
+}
+.ed-kanban__head {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ed-fg-muted);
+}
+.ed-kanban__cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  min-height: 24px;
+}
+.ed-kanban__card {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 8px;
+  background: var(--ed-surface-raised);
+  border: 1px solid var(--ed-border);
+  border-radius: 4px;
+  cursor: grab;
+}
+.ed-kanban__tools {
+  display: flex;
+  gap: 2px;
+  opacity: 0.4;
+}
+.ed-kanban__card:hover .ed-kanban__tools,
+.ed-kanban__card:focus-within .ed-kanban__tools {
+  opacity: 1;
+}
+
+/* Timeline */
+.ed-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 18px;
+  border-inline-start: 2px solid var(--ed-border);
+  display: grid;
+  gap: 12px;
+}
+.ed-timeline__item {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+}
+.ed-timeline__item::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -25px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ed-accent);
+  box-shadow: 0 0 0 2px var(--ed-bg);
+}
+.ed-timeline__date {
+  font-family: var(--ed-font-mono);
+  font-size: 13px;
+  color: var(--ed-fg-muted);
+}
+.ed-timeline__item p {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--ed-fg-muted);
+}
+
+/* Chart: series colors come from validated tokens; text never wears series colors. */
+.ed-chart {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--ed-border);
+  border-radius: var(--ed-radius);
+}
+.ed-chart__title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--ed-fg);
+}
+.ed-chart__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.ed-chart__grid {
+  stroke: var(--ed-chart-grid);
+  stroke-width: 1;
+}
+.ed-chart__axis {
+  stroke: var(--ed-border);
+  stroke-width: 1;
+}
+.ed-chart__tick {
+  fill: var(--ed-fg-muted);
+  font-size: 11px;
+}
+.ed-chart__value {
+  fill: var(--ed-fg);
+  font-size: 11px;
+}
+.ed-chart--s1 {
+  fill: var(--ed-chart-1);
+  stroke: var(--ed-chart-1);
+  background: var(--ed-chart-1);
+}
+.ed-chart--s2 {
+  fill: var(--ed-chart-2);
+  stroke: var(--ed-chart-2);
+  background: var(--ed-chart-2);
+}
+.ed-chart--s3 {
+  fill: var(--ed-chart-3);
+  stroke: var(--ed-chart-3);
+  background: var(--ed-chart-3);
+}
+.ed-chart--s4 {
+  fill: var(--ed-chart-4);
+  stroke: var(--ed-chart-4);
+  background: var(--ed-chart-4);
+}
+.ed-chart__mark {
+  stroke: none;
+}
+.ed-chart__line {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.ed-chart__dot.ed-chart--s1,
+.ed-chart__dot.ed-chart--s2,
+.ed-chart__dot.ed-chart--s3,
+.ed-chart__dot.ed-chart--s4 {
+  stroke: var(--ed-bg);
+  stroke-width: 2;
+}
+.ed-chart__mark:hover,
+.ed-chart__dot:hover {
+  opacity: 0.8;
+}
+.ed-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  margin: 0 0 6px;
+  padding: 0;
+  font-size: 12px;
+  color: var(--ed-fg-muted);
+}
+.ed-chart__legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ed-chart__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+.ed-chart__table {
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.ed-chart__table th,
+.ed-chart__table td {
+  border: 1px solid var(--ed-border);
+  padding: 4px 8px;
+  text-align: end;
+}
+.ed-chart__table th[scope="row"] {
+  text-align: start;
+}
+@media (forced-colors: active) {
+  .ed-chart--s1,
+  .ed-chart--s2,
+  .ed-chart--s3,
+  .ed-chart--s4 {
+    fill: CanvasText;
+    stroke: CanvasText;
+  }
+}
+
+/* FAQ */
+.ed-faq {
+  display: grid;
+  gap: 6px;
+}
+.ed-faq__item {
+  padding: 8px 12px;
+  border: 1px solid var(--ed-border);
+  border-radius: var(--ed-radius);
+  display: grid;
+  gap: 6px;
+}
+.ed-faq__item summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.ed-faq__item summary:focus-visible {
+  outline: 2px solid var(--ed-focus-ring);
+}
+.ed-faq__q {
+  font-weight: 600;
+}

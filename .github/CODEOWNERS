@@ -1,0 +1,11 @@
+# Area maintainers (replace with real GitHub teams once established).
+*                              @editor-org/maintainers
+/packages/core/                @editor-org/core
+/packages/core/src/security/   @editor-org/core @editor-org/security
+/packages/core/src/paste/      @editor-org/core @editor-org/security
+/packages/collaboration/       @editor-org/collaboration
+/packages/comments/            @editor-org/collaboration
+/packages/ai/                  @editor-org/ai @editor-org/security
+/packages/tables/              @editor-org/tables
+/packages/react/ /packages/vue/ /packages/svelte/ /packages/angular/  @editor-org/bindings
+/GOVERNANCE.md /LICENSE        @editor-org/tsc

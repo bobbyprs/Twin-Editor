@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an idea or a new block/plugin
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: Problem, description: What are you trying to do? }
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes: { label: Proposal, description: "Could it be a plugin? Which API would it need?" }
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [core, blocks, tables, media, markdown, ai, collaboration, comments, export, bindings, docs]
