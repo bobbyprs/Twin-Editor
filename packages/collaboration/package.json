@@ -1,7 +1,28 @@
 {
-  "name": "@editor/collaboration",
+  "name": "@nemotron/collaboration",
   "version": "0.1.0",
+  "description": "Offline-first real-time collaboration for Twin Editor (Yjs): presence, cursors, IndexedDB, version history.",
+  "keywords": [
+    "collaboration",
+    "crdt",
+    "offline-first",
+    "realtime",
+    "twin-editor",
+    "yjs"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/collaboration#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/collaboration"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.js",
@@ -14,7 +35,9 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -23,12 +46,15 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*",
+    "@nemotron/core": "workspace:*",
     "@lexical/yjs": "^0.53.0",
     "lexical": "^0.53.0",
     "y-indexeddb": "^9.0.12",
     "y-protocols": "^1.0.7",
     "y-websocket": "^3.1.0",
     "yjs": "^13.6.33"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

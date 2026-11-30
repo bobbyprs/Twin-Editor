@@ -5,7 +5,7 @@ import {
   createEditorUI,
   type EditorInstance,
   type EditorOptions,
-} from "@editor/core";
+} from "@nemotron/core";
 import {
   type Component,
   createApp,
@@ -21,7 +21,7 @@ import {
   watch,
 } from "vue";
 
-export * from "@editor/core";
+export * from "@nemotron/core";
 
 /** Composable: editor bound to the component's lifetime. */
 export function useEditor(options: EditorOptions = {}): Ref<EditorInstance | null> {

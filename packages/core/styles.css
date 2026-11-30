@@ -1,5 +1,5 @@
 /*
- * @editor/core default styles.
+ * @nemotron/core default styles.
  * Consumes --ed-* tokens set by the theme engine. Ships as a static file:
  * no runtime <style> injection, compatible with strict CSP.
  */

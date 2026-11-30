@@ -1,7 +1,29 @@
 {
-  "name": "@editor/blocks",
+  "name": "@nemotron/blocks",
   "version": "0.1.0",
+  "description": "Notion-style blocks for Twin Editor: Mermaid diagrams, Kanban, Timeline, Chart and FAQ.",
+  "keywords": [
+    "blocks",
+    "chart",
+    "kanban",
+    "mermaid",
+    "notion",
+    "timeline",
+    "twin-editor"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/blocks#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/blocks"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -18,7 +40,9 @@
   },
   "files": [
     "dist",
-    "styles.css"
+    "styles.css",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -27,9 +51,8 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*"
+    "@nemotron/core": "workspace:*"
   },
-  "description": "Notion-style blocks: Mermaid, Kanban, Timeline, Chart, FAQ.",
   "peerDependencies": {
     "mermaid": ">=10"
   },
@@ -37,5 +60,8 @@
     "mermaid": {
       "optional": true
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

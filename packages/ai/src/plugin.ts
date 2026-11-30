@@ -1,5 +1,5 @@
-import { $anchorBlock, defineBlock, definePlugin, type EditorInstance, type EditorPlugin, Emitter } from "@editor/core";
 import { $getBlockById } from "@lexical/extension";
+import { $anchorBlock, defineBlock, definePlugin, type EditorInstance, type EditorPlugin, Emitter } from "@nemotron/core";
 import {
   $createParagraphNode,
   $createRangeSelection,
@@ -297,7 +297,7 @@ export function createAI(options: AIOptions): AIController {
   });
 
   const plugin = definePlugin({
-    name: "@editor/ai",
+    name: "@nemotron/ai",
     setup(ctx) {
       editorRef = ctx.editor;
       ctx.onDispose(() => {

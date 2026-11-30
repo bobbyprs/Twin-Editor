@@ -1,4 +1,4 @@
-import type { EditorDocument } from "@editor/core";
+import type { EditorDocument } from "@nemotron/core";
 
 export interface Version {
   id: string;

@@ -1,4 +1,3 @@
-import { definePlugin, type EditorInstance, type EditorPlugin, Emitter } from "@editor/core";
 import {
   type Binding,
   CONNECTED_COMMAND,
@@ -11,6 +10,7 @@ import {
   syncLexicalUpdateToYjs,
   syncYjsChangesToLexical,
 } from "@lexical/yjs";
+import { definePlugin, type EditorInstance, type EditorPlugin, Emitter } from "@nemotron/core";
 import {
   $createParagraphNode,
   $getRoot,
@@ -136,7 +136,7 @@ export function createCollaboration(options: CollaborationOptions): Collaboratio
   };
 
   const plugin = definePlugin({
-    name: "@editor/collaboration",
+    name: "@nemotron/collaboration",
     setup(ctx) {
       const editor = ctx.lexical;
       editorRef = ctx.editor;

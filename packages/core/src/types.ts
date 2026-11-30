@@ -1,5 +1,5 @@
 /**
- * Public type surface of @editor/core.
+ * Public type surface of @nemotron/core.
  *
  * Everything in this file is part of the semver-stable API. Changes here
  * require an RFC (see GOVERNANCE.md) and a major version bump when breaking.
@@ -80,7 +80,7 @@ export interface BlockView<TData extends BlockData = BlockData> {
 }
 
 /**
- * Framework-agnostic renderer. Framework packages (@editor/react, ...)
+ * Framework-agnostic renderer. Framework packages (@nemotron/react, ...)
  * adapt components into this shape.
  */
 export type BlockRenderer<TData extends BlockData = BlockData> = (ctx: BlockRenderContext<TData>) => BlockView<TData> | void;
@@ -376,8 +376,8 @@ export interface EditorMetrics {
 /* ------------------------------------------------------------------ */
 
 /**
- * Serialization providers. Core ships json/html/text; @editor/markdown
- * contributes "markdown"; @editor/export contributes docx/pdf/etc.
+ * Serialization providers. Core ships json/html/text; @nemotron/markdown
+ * contributes "markdown"; @nemotron/export contributes docx/pdf/etc.
  */
 export interface FormatProvider {
   format: DocumentFormat | (string & {});

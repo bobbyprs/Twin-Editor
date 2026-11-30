@@ -1,4 +1,4 @@
-import { createEditor, type EditorInstance } from "@editor/core";
+import { createEditor, type EditorInstance } from "@nemotron/core";
 import { afterEach, describe, expect, it } from "vitest";
 import { blocksPlugin, type KanbanData, kanban, niceTicks, parseChartCsv, renderChart, sortTimeline, toChartCsv } from "../src";
 

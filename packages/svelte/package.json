@@ -1,7 +1,27 @@
 {
-  "name": "@editor/svelte",
+  "name": "@nemotron/svelte",
   "version": "0.1.0",
+  "description": "Svelte 5 bindings for Twin Editor: use:editor action, editorState store and Svelte components as blocks.",
+  "keywords": [
+    "lexical",
+    "rich-text-editor",
+    "svelte",
+    "twin-editor",
+    "wysiwyg"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/svelte#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/svelte"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.js",
@@ -14,7 +34,9 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -23,12 +45,15 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*"
+    "@nemotron/core": "workspace:*"
   },
   "devDependencies": {
     "svelte": "^5.59.1"
   },
   "peerDependencies": {
     "svelte": ">=5"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

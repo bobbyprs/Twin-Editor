@@ -1,5 +1,5 @@
-import type { EditorDocument } from "@editor/core";
-import { sanitizeUrl } from "@editor/core";
+import type { EditorDocument } from "@nemotron/core";
+import { sanitizeUrl } from "@nemotron/core";
 import { strToU8, zipSync } from "fflate";
 
 /**

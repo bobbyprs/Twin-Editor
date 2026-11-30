@@ -1,4 +1,4 @@
-import { registerBlock } from "@editor/core";
+import { registerBlock } from "@nemotron/core";
 import { afterEach, describe, expect, it } from "vitest";
 import { createApp, defineComponent, h, nextTick } from "vue";
 import { Editor, EditorContent, type EditorInstance, useEditor, type VueBlockProps, vueBlock } from "../src";
@@ -20,7 +20,7 @@ const flush = async () => {
   }
 };
 
-describe("@editor/vue", () => {
+describe("@nemotron/vue", () => {
   it("useEditor + EditorContent mount and destroy with the component", async () => {
     let instance: EditorInstance | null = null;
     const app = mount(

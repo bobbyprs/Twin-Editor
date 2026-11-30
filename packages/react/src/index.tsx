@@ -9,7 +9,7 @@ import {
   type EditorOptions,
   formatShortcut,
   type SlashState,
-} from "@editor/core";
+} from "@nemotron/core";
 import {
   type ComponentType,
   type CSSProperties,
@@ -24,7 +24,7 @@ import {
 } from "react";
 import { createRoot, type Root } from "react-dom/client";
 
-export * from "@editor/core";
+export * from "@nemotron/core";
 
 const useIsomorphicLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 

@@ -15,7 +15,7 @@ import { sanitizeUrl } from "../security/url";
  * An image that flows inline with text: email signatures, icons in table
  * cells, linked logos, emoji-like pictures. Pasted `<img>` elements become this
  * node, so HTML from Outlook, Gmail, Word or web pages keeps its pictures.
- * (Large standalone images are the `image` block in @editor/media.)
+ * (Large standalone images are the `image` block in @nemotron/media.)
  */
 export type SerializedInlineImageNode = Spread<
   {

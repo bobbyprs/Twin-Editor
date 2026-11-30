@@ -7,6 +7,14 @@ import { type RenderedToolbar, renderToolbar } from "./toolbar";
  * below its `anchor()` element (above it if there is no room).
  * Ctrl+F9 moves focus into it; Escape returns to the text.
  */
+// Works in browsers, and in DOM-less test/SSR environments without rAF.
+const raf: (cb: () => void) => number =
+  typeof requestAnimationFrame === "function"
+    ? (cb) => requestAnimationFrame(cb)
+    : (cb) => setTimeout(cb, 16) as unknown as number;
+const caf: (id: number) => void =
+  typeof cancelAnimationFrame === "function" ? (id) => cancelAnimationFrame(id) : (id) => clearTimeout(id);
+
 export function createContextToolbars(editor: EditorInstance, root: HTMLElement): Dispose {
   const host = (root.closest(".ed-shell") as HTMLElement | null) ?? document.body;
   const wrap = document.createElement("div");
@@ -53,8 +61,8 @@ export function createContextToolbars(editor: EditorInstance, root: HTMLElement)
   };
 
   const update = () => {
-    cancelAnimationFrame(frame);
-    frame = requestAnimationFrame(() => {
+    caf(frame);
+    frame = raf(() => {
       if (wrap.contains(document.activeElement)) {
         rendered?.sync();
         position();
@@ -103,7 +111,7 @@ export function createContextToolbars(editor: EditorInstance, root: HTMLElement)
   ];
   update();
   return () => {
-    cancelAnimationFrame(frame);
+    caf(frame);
     for (const u of unsubs) u();
     root.removeEventListener("keydown", onKey);
     window.removeEventListener("scroll", position, true);

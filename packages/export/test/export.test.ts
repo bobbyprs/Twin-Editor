@@ -1,4 +1,4 @@
-import { createEditor, type EditorInstance } from "@editor/core";
+import { createEditor, type EditorInstance } from "@nemotron/core";
 import { strFromU8, unzipSync } from "fflate";
 import { afterEach, describe, expect, it } from "vitest";
 import { documentToDocx, exportPlugin, toHtmlDocument } from "../src";

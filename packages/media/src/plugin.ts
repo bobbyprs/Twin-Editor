@@ -1,5 +1,5 @@
-import { definePlugin, type EditorInstance, type EditorPlugin } from "@editor/core";
 import { DRAG_DROP_PASTE } from "@lexical/rich-text";
+import { definePlugin, type EditorInstance, type EditorPlugin } from "@nemotron/core";
 import {
   $getSelection,
   $isParagraphNode,
@@ -61,7 +61,7 @@ export function mediaPlugin(options: MediaPluginOptions = {}): EditorPlugin {
   }
 
   return definePlugin({
-    name: "@editor/media",
+    name: "@nemotron/media",
     setup(ctx) {
       const hooks: MediaBlockHooks = {
         embedProviders: providers,

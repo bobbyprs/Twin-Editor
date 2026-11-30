@@ -4,13 +4,13 @@ import { execSync } from "node:child_process";
 const ALLOWED =
   /^(MIT|ISC|0BSD|BSD-2-Clause|BSD-3-Clause|Apache-2\.0|MPL-2\.0|BlueOak-1\.0\.0|CC0-1\.0|Unlicense|Python-2\.0|\(?(MIT|Apache-2\.0|MPL-2\.0)( OR (MIT|Apache-2\.0|MPL-2\.0|GPL-2\.0|LGPL-2\.1))*\)?)$/;
 // Reviewed exceptions. Only reachable through the OPTIONAL `mermaid` peer of
-// @editor/blocks, which apps opt into explicitly; never bundled by our packages.
+// @nemotron/blocks, which apps opt into explicitly; never bundled by our packages.
 const IGNORED = {
   elkjs: "EPL-2.0 OR GPL-3.0; transitive via optional peer mermaid",
   khroma: "MIT (missing license metadata); transitive via optional peer mermaid",
 };
 const json = JSON.parse(
-  execSync('pnpm -r --filter "!@editor/playground" licenses list --prod --json', {
+  execSync('pnpm -r --filter "!@nemotron/playground" licenses list --prod --json', {
     encoding: "utf8",
     maxBuffer: 64 * 1024 * 1024,
   }),

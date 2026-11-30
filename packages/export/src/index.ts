@@ -1,4 +1,4 @@
-import { definePlugin, type EditorInstance, type EditorPlugin, escapeHtml } from "@editor/core";
+import { definePlugin, type EditorInstance, type EditorPlugin, escapeHtml } from "@nemotron/core";
 import { DOCX_MIME, type DocxOptions, documentToDocx } from "./docx";
 
 export { DOCX_MIME, type DocxOptions, documentToDocx } from "./docx";
@@ -6,7 +6,7 @@ export { DOCX_MIME, type DocxOptions, documentToDocx } from "./docx";
 export interface HtmlDocumentOptions {
   title?: string;
   lang?: string;
-  /** CSS inlined into <style>. Pass the contents of @editor/core/styles.css for a faithful copy. */
+  /** CSS inlined into <style>. Pass the contents of @nemotron/core/styles.css for a faithful copy. */
   css?: string;
 }
 
@@ -110,7 +110,7 @@ export function exportAs(editor: EditorInstance, format: ExportFormat, basename 
 /** Registers "html-document" as a format and export.* commands. */
 export function exportPlugin(): EditorPlugin {
   return definePlugin({
-    name: "@editor/export",
+    name: "@nemotron/export",
     setup(ctx) {
       ctx.registerFormat({ format: "html-document", mimeType: "text/html", export: (e) => toHtmlDocument(e) });
       for (const f of ["html", "markdown", "json", "text", "docx", "pdf", "html-document"] as ExportFormat[]) {

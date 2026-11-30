@@ -1,5 +1,5 @@
-import { createEditor, type EditorInstance } from "@editor/core";
 import { $isTableCellNode, $isTableNode, type TableCellNode, type TableNode } from "@lexical/table";
+import { createEditor, type EditorInstance } from "@nemotron/core";
 import { $getRoot } from "lexical";
 import { afterEach, describe, expect, it } from "vitest";
 import {

@@ -68,7 +68,7 @@ describe("createEditor", () => {
 
   it("gives a helpful error for missing format providers", () => {
     editor = createEditor();
-    expect(() => editor.export("markdown")).toThrow(/@editor\/markdown/);
+    expect(() => editor.export("markdown")).toThrow(/@nemotron\/markdown/);
   });
 });
 

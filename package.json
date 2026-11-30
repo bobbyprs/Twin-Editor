@@ -13,12 +13,12 @@
     "typecheck": "turbo run typecheck",
     "lint": "biome check .",
     "format": "biome format --write .",
-    "playground": "pnpm --filter @editor/playground dev",
+    "playground": "pnpm --filter @nemotron/playground dev",
     "changeset": "changeset",
     "release": "turbo run build && changeset publish",
     "size": "node scripts/check-size.mjs",
     "licenses": "node scripts/check-licenses.mjs",
-    "e2e": "pnpm --filter @editor/playground e2e"
+    "e2e": "pnpm --filter @nemotron/playground e2e"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",

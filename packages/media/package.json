@@ -1,7 +1,28 @@
 {
-  "name": "@editor/media",
+  "name": "@nemotron/media",
   "version": "0.1.0",
+  "description": "Image, video and audio blocks for Twin Editor: uploads, compression, crop/rotate, safe YouTube/Vimeo embeds.",
+  "keywords": [
+    "embed",
+    "image",
+    "rich-text-editor",
+    "twin-editor",
+    "upload",
+    "video"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/media#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/media"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -18,7 +39,9 @@
   },
   "files": [
     "dist",
-    "styles.css"
+    "styles.css",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -27,8 +50,11 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*",
+    "@nemotron/core": "workspace:*",
     "@lexical/rich-text": "^0.53.0",
     "lexical": "^0.53.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

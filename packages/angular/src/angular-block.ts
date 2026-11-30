@@ -1,5 +1,5 @@
 import { type ApplicationRef, createComponent, type EnvironmentInjector, type Type } from "@angular/core";
-import type { BlockData, BlockDefinition, EditorInstance } from "@editor/core";
+import type { BlockData, BlockDefinition, EditorInstance } from "@nemotron/core";
 
 /** Inputs an Angular block component may declare (all optional). */
 export interface AngularBlockInputs<T extends BlockData> {

@@ -1,4 +1,4 @@
-import { createEditor, type EditorInstance } from "@editor/core";
+import { createEditor, type EditorInstance } from "@nemotron/core";
 import { $createTextNode, $getRoot, $isElementNode } from "lexical";
 import { afterEach, describe, expect, it } from "vitest";
 import { applyUpdate, Doc } from "yjs";

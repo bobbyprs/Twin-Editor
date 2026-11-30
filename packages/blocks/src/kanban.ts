@@ -1,4 +1,4 @@
-import { defineBlock } from "@editor/core";
+import { defineBlock } from "@nemotron/core";
 import { button, el, isolate, uid } from "./dom";
 
 export interface KanbanCard {

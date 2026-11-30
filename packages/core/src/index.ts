@@ -1,5 +1,5 @@
 /**
- * @editor/core — framework-agnostic editor runtime built on Lexical.
+ * @nemotron/core — framework-agnostic editor runtime built on Lexical.
  *
  * Tree-shaking: the package is `sideEffects: false`; UI helpers
  * (createEditorUI, createToolbar, createSlashMenu) are only bundled if used.

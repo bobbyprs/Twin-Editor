@@ -16,7 +16,7 @@ Thanks for helping. This project is meant to be built by its community, and this
 pnpm install
 pnpm playground          # live demo against sources
 pnpm test                # all tests
-pnpm --filter @editor/core test -- --watch
+pnpm --filter @nemotron/core test -- --watch
 pnpm typecheck && pnpm lint
 ```
 
@@ -24,7 +24,7 @@ Requirements: Node ≥ 20, pnpm ≥ 10.
 
 ## Pull requests
 
-1. Branch from `main`, using a name like `fix/table-paste-merged-cells`.
+1. Branch from `master`, using a name like `fix/table-paste-merged-cells`.
 2. Keep each PR focused: one logical change.
 3. **Add tests.** Bug fixes need a regression test. Features need behavior tests (see [testing strategy](docs/12-build-test-release.md#testing-strategy)).
 4. Run `pnpm changeset` for any user-facing change.
@@ -35,7 +35,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/) (`fe
 
 ### Review
 
-- One maintainer approval is enough for feature packages. Changes to `@editor/core` or public types need **two**, including one core maintainer.
+- One maintainer approval is enough for feature packages. Changes to `@nemotron/core` or public types need **two**, including one core maintainer.
 - Security-sensitive code (`core/src/security`, `paste`, serializers, providers) also needs a security-team review.
 - Reviews aim for a first response within 3 working days.
 
@@ -52,7 +52,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/) (`fe
 
 Open an RFC (a GitHub Discussion in the **RFC** category, using the template) for:
 
-- new public APIs in `@editor/core`, or breaking changes anywhere;
+- new public APIs in `@nemotron/core`, or breaking changes anywhere;
 - document-schema changes;
 - new packages in the monorepo;
 - changes to governance or licensing.

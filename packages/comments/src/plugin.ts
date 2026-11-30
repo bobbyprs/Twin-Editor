@@ -1,5 +1,5 @@
-import { definePlugin, type EditorInstance, type EditorPlugin, Emitter } from "@editor/core";
 import { $getMarkIDs, $isMarkNode, $unwrapMarkNode, $wrapSelectionInMarkNode, MarkExtension, type MarkNode } from "@lexical/mark";
+import { definePlugin, type EditorInstance, type EditorPlugin, Emitter } from "@nemotron/core";
 import {
   $createRangeSelection,
   $getNodeByKey,
@@ -98,7 +98,7 @@ export function createComments(options: CommentsOptions): CommentsController {
   const controller: CommentsController = {
     store,
     plugin: definePlugin({
-      name: "@editor/comments",
+      name: "@nemotron/comments",
       extensions: [MarkExtension],
       setup(ctx) {
         editor = ctx.editor;

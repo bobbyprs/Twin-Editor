@@ -11,7 +11,7 @@ import {
   type OnDestroy,
   Output,
 } from "@angular/core";
-import { createEditor, createEditorUI, type EditorInstance, type EditorOptions } from "@editor/core";
+import { createEditor, createEditorUI, type EditorInstance, type EditorOptions } from "@nemotron/core";
 
 /**
  * Batteries-included editor:

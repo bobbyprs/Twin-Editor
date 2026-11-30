@@ -1,4 +1,4 @@
-import { Emitter } from "@editor/core";
+import { Emitter } from "@nemotron/core";
 import type { Doc, Map as YMap } from "yjs";
 
 export interface CommentAuthor {

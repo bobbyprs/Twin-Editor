@@ -1,4 +1,4 @@
-import { definePlugin, type EditorPlugin } from "@editor/core";
+import { definePlugin, type EditorPlugin } from "@nemotron/core";
 import { chartBlock } from "./chart";
 import { faqBlock } from "./faq";
 import { kanbanBlock } from "./kanban";
@@ -22,7 +22,7 @@ export interface BlocksPluginOptions {
 /** All Notion-style extra blocks. Each is also exported individually for tree-shaking. */
 export function blocksPlugin(options: BlocksPluginOptions = {}): EditorPlugin {
   return definePlugin({
-    name: "@editor/blocks",
+    name: "@nemotron/blocks",
     setup(ctx) {
       if (options.mermaid !== false) ctx.registerBlock(mermaidBlock(options.mermaid || {}));
       if (options.kanban !== false) ctx.registerBlock(kanbanBlock());

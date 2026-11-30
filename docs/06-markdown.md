@@ -1,6 +1,6 @@
 # 06 · Markdown
 
-Markdown is a first-class format, not a lossy afterthought. `@editor/markdown` builds on `@lexical/markdown` and adds the pieces real documents need.
+Markdown is a first-class format, not a lossy afterthought. `@nemotron/markdown` builds on `@lexical/markdown` and adds the pieces real documents need.
 
 ```ts
 const editor = createEditor({ plugins: [markdownPlugin()] });

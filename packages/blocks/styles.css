@@ -1,4 +1,4 @@
-/* @editor/blocks — consumes --ed-* tokens from @editor/core. */
+/* @nemotron/blocks — consumes --ed-* tokens from @nemotron/core. */
 .ed-blk__btn {
   min-width: 26px;
   height: 26px;

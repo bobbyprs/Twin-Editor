@@ -23,13 +23,13 @@ flowchart TB
   end
 
   subgraph Bindings["Framework bindings (thin, &lt;300 LOC each)"]
-    BR["@editor/react"]
-    BV["@editor/vue"]
-    BS["@editor/svelte"]
-    BA["@editor/angular"]
+    BR["@nemotron/react"]
+    BV["@nemotron/vue"]
+    BS["@nemotron/svelte"]
+    BA["@nemotron/angular"]
   end
 
-  subgraph Core["@editor/core"]
+  subgraph Core["@nemotron/core"]
     API["EditorInstance API<br/>exec · import/export · blocks · theme · slash · on()"]
     SDK["Plugin SDK<br/>PluginContext · registries · Dispose"]
     CMD["Command bus<br/>+ metrics"]
@@ -47,14 +47,14 @@ flowchart TB
   end
 
   subgraph Features["Feature packages (plugins)"]
-    MD["@editor/markdown"]
-    TB["@editor/tables"]
-    ME["@editor/media"]
-    BL["@editor/blocks"]
-    AI["@editor/ai"]
-    CO["@editor/collaboration"]
-    CM["@editor/comments"]
-    EX["@editor/export"]
+    MD["@nemotron/markdown"]
+    TB["@nemotron/tables"]
+    ME["@nemotron/media"]
+    BL["@nemotron/blocks"]
+    AI["@nemotron/ai"]
+    CO["@nemotron/collaboration"]
+    CM["@nemotron/comments"]
+    EX["@nemotron/export"]
   end
 
   subgraph External["Optional, self-hosted services"]
@@ -83,8 +83,8 @@ flowchart TB
 
 ## Layering rules (enforced in review)
 
-1. **`@editor/core` depends only on Lexical and DOMPurify.** It never imports a feature package.
-2. **Feature packages depend on core and their own third-party deps**, never on each other. Optional integrations go through registries. For example, markdown discovers image blocks through `editor.registry.blocks()` rather than importing `@editor/media`.
+1. **`@nemotron/core` depends only on Lexical and DOMPurify.** It never imports a feature package.
+2. **Feature packages depend on core and their own third-party deps**, never on each other. Optional integrations go through registries. For example, markdown discovers image blocks through `editor.registry.blocks()` rather than importing `@nemotron/media`.
 3. **Bindings depend on core plus their framework (as a peer)**, nothing else.
 4. **Every runtime contribution is reversible.** Each `register*` returns a `Dispose`. No module-level side effects (`sideEffects: false`, except CSS).
 5. **No global singletons.** Two editors on a page share nothing: registries, themes, the DOMPurify instance per window, and the block host per editor.
@@ -127,9 +127,9 @@ flowchart TB
 | Task graph        | **Turborepo**                     | `build` → `^build`; `typecheck`/`test` depend on upstream builds; local and remote caching |
 | JS bundling       | **tsup** (esbuild)                | ESM-only, ES2022, sourcemaps, dependencies external, so apps tree-shake                    |
 | Type declarations | **tsc 7** (`emitDeclarationOnly`) | Native TypeScript compiler. Angular builds with **ng-packagr** on a package-local TS 6     |
-| Tests             | **Vitest** + jsdom                | Shared config aliases `@editor/*` to sources, so tests never run against a stale `dist`    |
+| Tests             | **Vitest** + jsdom                | Shared config aliases `@nemotron/*` to sources, so tests never run against a stale `dist`  |
 | Lint/format       | **Biome**                         | Single fast tool. Recommended rules plus a11y                                              |
-| Versioning        | **Changesets**                    | Fixed versioning across `@editor/*`                                                        |
+| Versioning        | **Changesets**                    | Fixed versioning across `@nemotron/*`                                                      |
 
 ## Package structure (every package)
 
