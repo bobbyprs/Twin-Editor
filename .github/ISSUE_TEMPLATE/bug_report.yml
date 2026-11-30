@@ -12,7 +12,7 @@ body:
     validations: { required: true }
   - type: input
     id: versions
-    attributes: { label: Package versions, placeholder: "@editor/core 0.1.0, @editor/react 0.1.0" }
+    attributes: { label: Package versions, placeholder: "@nemotron/core 0.1.0, @nemotron/react 0.1.0" }
   - type: input
     id: env
     attributes: { label: Browser / OS / framework, placeholder: "Chrome 141, macOS 15, React 19" }

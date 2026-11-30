@@ -1,13 +1,3 @@
-import {
-  $createBlockNode,
-  $createCalloutNode,
-  $isBlockNode,
-  $isCalloutNode,
-  BlockNode,
-  CalloutNode,
-  type CalloutVariant,
-  type EditorInstance,
-} from "@editor/core";
 import { $createHorizontalRuleNode, $isHorizontalRuleNode, HorizontalRuleNode } from "@lexical/extension";
 import {
   $convertFromMarkdownString,
@@ -34,6 +24,16 @@ import {
   TableNode,
   TableRowNode,
 } from "@lexical/table";
+import {
+  $createBlockNode,
+  $createCalloutNode,
+  $isBlockNode,
+  $isCalloutNode,
+  BlockNode,
+  CalloutNode,
+  type CalloutVariant,
+  type EditorInstance,
+} from "@nemotron/core";
 import type { ElementNode, LexicalNode } from "lexical";
 
 /* ------------------------------------------------------------------ */

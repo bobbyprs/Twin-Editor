@@ -1,4 +1,4 @@
-import { type BlockRenderContext, defineBlock, escapeHtml, sanitizeUrl } from "@editor/core";
+import { type BlockRenderContext, defineBlock, escapeHtml, sanitizeUrl } from "@nemotron/core";
 import { DEFAULT_EMBED_PROVIDERS, type EmbedProvider, parseEmbed } from "./embeds";
 import { type CropRect, normalizeCrop } from "./files";
 

@@ -1,7 +1,30 @@
 {
-  "name": "@editor/ai",
+  "name": "@nemotron/ai",
   "version": "0.1.0",
+  "description": "Provider-agnostic AI for Twin Editor: OpenAI, Azure, Anthropic Claude, Gemini, Ollama, LM Studio or your own proxy.",
+  "keywords": [
+    "ai",
+    "claude",
+    "gemini",
+    "llm",
+    "ollama",
+    "openai",
+    "rich-text-editor",
+    "twin-editor"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/ai#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/ai"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -18,7 +41,9 @@
   },
   "files": [
     "dist",
-    "styles.css"
+    "styles.css",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -27,8 +52,11 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*",
+    "@nemotron/core": "workspace:*",
     "@lexical/extension": "^0.53.0",
     "lexical": "^0.53.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

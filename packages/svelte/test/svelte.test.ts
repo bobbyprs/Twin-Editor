@@ -2,7 +2,7 @@ import { get } from "svelte/store";
 import { describe, expect, it } from "vitest";
 import { type EditorInstance, editor, editorState } from "../src";
 
-describe("@editor/svelte", () => {
+describe("@nemotron/svelte", () => {
   it("action mounts UI and destroys with the node", () => {
     const node = document.createElement("div");
     document.body.append(node);

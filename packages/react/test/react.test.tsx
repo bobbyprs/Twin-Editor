@@ -1,4 +1,4 @@
-import { registerBlock } from "@editor/core";
+import { registerBlock } from "@nemotron/core";
 import { act, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { afterEach, describe, expect, it } from "vitest";
@@ -17,7 +17,7 @@ function render(node: React.ReactNode) {
   return root;
 }
 
-describe("@editor/react", () => {
+describe("@nemotron/react", () => {
   it("mounts a full editor with toolbar and content, and cleans up", async () => {
     let instance: EditorInstance | null = null;
     const root = render(

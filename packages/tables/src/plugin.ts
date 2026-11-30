@@ -1,4 +1,3 @@
-import { definePlugin, type EditorPlugin } from "@editor/core";
 import {
   $computeTableMap,
   $deleteTableColumnAtSelection,
@@ -21,6 +20,7 @@ import {
   type TableRowNode,
 } from "@lexical/table";
 import { $findMatchingParent } from "@lexical/utils";
+import { definePlugin, type EditorPlugin } from "@nemotron/core";
 import {
   $createLineBreakNode,
   $createParagraphNode,
@@ -104,7 +104,7 @@ export interface TablesPluginOptions {
 
 export function tablesPlugin(options: TablesPluginOptions = {}): EditorPlugin {
   return definePlugin({
-    name: "@editor/tables",
+    name: "@nemotron/tables",
     setup(ctx) {
       const lexical = ctx.lexical;
       /** View-only filters keyed by table node key: filtering never edits the document. */

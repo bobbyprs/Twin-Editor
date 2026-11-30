@@ -35,31 +35,31 @@ importers:
 
   apps/playground:
     dependencies:
-      '@editor/ai':
+      '@nemotron/ai':
         specifier: workspace:*
         version: link:../../packages/ai
-      '@editor/blocks':
+      '@nemotron/blocks':
         specifier: workspace:*
         version: link:../../packages/blocks
-      '@editor/collaboration':
+      '@nemotron/collaboration':
         specifier: workspace:*
         version: link:../../packages/collaboration
-      '@editor/comments':
+      '@nemotron/comments':
         specifier: workspace:*
         version: link:../../packages/comments
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@editor/export':
+      '@nemotron/export':
         specifier: workspace:*
         version: link:../../packages/export
-      '@editor/markdown':
+      '@nemotron/markdown':
         specifier: workspace:*
         version: link:../../packages/markdown
-      '@editor/media':
+      '@nemotron/media':
         specifier: workspace:*
         version: link:../../packages/media
-      '@editor/tables':
+      '@nemotron/tables':
         specifier: workspace:*
         version: link:../../packages/tables
       mermaid:
@@ -81,19 +81,19 @@ importers:
 
   packages/ai:
     dependencies:
-      '@editor/core':
-        specifier: workspace:*
-        version: link:../core
       '@lexical/extension':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
+      '@nemotron/core':
+        specifier: workspace:*
+        version: link:../core
       lexical:
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
 
   packages/angular:
     dependencies:
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -128,7 +128,7 @@ importers:
 
   packages/blocks:
     dependencies:
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../core
       mermaid:
@@ -137,12 +137,12 @@ importers:
 
   packages/collaboration:
     dependencies:
-      '@editor/core':
-        specifier: workspace:*
-        version: link:../core
       '@lexical/yjs':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)(yjs@13.6.33)
+      '@nemotron/core':
+        specifier: workspace:*
+        version: link:../core
       lexical:
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
@@ -161,15 +161,15 @@ importers:
 
   packages/comments:
     dependencies:
-      '@editor/core':
-        specifier: workspace:*
-        version: link:../core
       '@lexical/mark':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
       '@lexical/utils':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
+      '@nemotron/core':
+        specifier: workspace:*
+        version: link:../core
       lexical:
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
@@ -224,7 +224,7 @@ importers:
 
   packages/export:
     dependencies:
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../core
       fflate:
@@ -236,9 +236,6 @@ importers:
 
   packages/markdown:
     dependencies:
-      '@editor/core':
-        specifier: workspace:*
-        version: link:../core
       '@lexical/code':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
@@ -260,25 +257,28 @@ importers:
       '@lexical/table':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
+      '@nemotron/core':
+        specifier: workspace:*
+        version: link:../core
       lexical:
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
 
   packages/media:
     dependencies:
-      '@editor/core':
-        specifier: workspace:*
-        version: link:../core
       '@lexical/rich-text':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
+      '@nemotron/core':
+        specifier: workspace:*
+        version: link:../core
       lexical:
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
 
   packages/react:
     dependencies:
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -297,7 +297,7 @@ importers:
 
   packages/svelte:
     dependencies:
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -307,22 +307,22 @@ importers:
 
   packages/tables:
     dependencies:
-      '@editor/core':
-        specifier: workspace:*
-        version: link:../core
       '@lexical/table':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
       '@lexical/utils':
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
+      '@nemotron/core':
+        specifier: workspace:*
+        version: link:../core
       lexical:
         specifier: ^0.53.0
         version: 0.53.0(typescript@7.0.2)
 
   packages/vue:
     dependencies:
-      '@editor/core':
+      '@nemotron/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:

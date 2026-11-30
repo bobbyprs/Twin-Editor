@@ -1,4 +1,4 @@
-import { createEditor, defineBlock, type EditorInstance, registerBlock } from "@editor/core";
+import { createEditor, defineBlock, type EditorInstance, registerBlock } from "@nemotron/core";
 import { afterEach, describe, expect, it } from "vitest";
 import { htmlToMarkdown, markdownPlugin, markdownToHtml } from "../src";
 

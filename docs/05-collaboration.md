@@ -25,7 +25,7 @@ flowchart LR
 ## API
 
 ```ts
-import { createCollaboration, collaborativeEditorOptions, colorForUser } from "@editor/collaboration";
+import { createCollaboration, collaborativeEditorOptions, colorForUser } from "@nemotron/collaboration";
 import { WebsocketProvider } from "y-websocket";
 
 const session = createCollaboration({
@@ -44,16 +44,16 @@ await session.saveVersion("Before legal review");
 await session.restoreVersion(id); // a normal edit: synced to all peers and undoable
 ```
 
-| Feature                                                 | Status  | Implementation                                                                                         |
-| ------------------------------------------------------- | ------- | ------------------------------------------------------------------------------------------------------ |
-| Multi-user editing                                      | ✓       | `@lexical/yjs` binding (`createBinding`, `syncLexicalUpdateToYjs`, `syncYjsChangesToLexical`)          |
-| Presence                                                | ✓       | Awareness states through `peers()` / `onPeers()`                                                       |
-| User cursors & live selections                          | ✓       | `syncCursorPositions` into an `aria-hidden` overlay positioned over the editor                         |
-| Comments                                                | ✓       | `@editor/comments` with `yjsCommentStore(doc)`: threads in a `Y.Map`, anchors as marks in the document |
-| Suggestions                                             | ✓       | Comment threads carrying a proposed replacement, with `accept()` / `reject()` and a conflict check     |
-| Track changes (inline insert/delete marks while typing) | Planned | See the [roadmap](13-roadmap.md), phase 3                                                              |
-| Version history                                         | ✓       | Portable `EditorDocument` snapshots in a pluggable `VersionStore` (memory, IndexedDB, your API)        |
-| Offline                                                 | ✓       | `LocalProvider` + `y-indexeddb`. `BroadcastChannelProvider` for multi-tab                              |
+| Feature                                                 | Status  | Implementation                                                                                           |
+| ------------------------------------------------------- | ------- | -------------------------------------------------------------------------------------------------------- |
+| Multi-user editing                                      | ✓       | `@lexical/yjs` binding (`createBinding`, `syncLexicalUpdateToYjs`, `syncYjsChangesToLexical`)            |
+| Presence                                                | ✓       | Awareness states through `peers()` / `onPeers()`                                                         |
+| User cursors & live selections                          | ✓       | `syncCursorPositions` into an `aria-hidden` overlay positioned over the editor                           |
+| Comments                                                | ✓       | `@nemotron/comments` with `yjsCommentStore(doc)`: threads in a `Y.Map`, anchors as marks in the document |
+| Suggestions                                             | ✓       | Comment threads carrying a proposed replacement, with `accept()` / `reject()` and a conflict check       |
+| Track changes (inline insert/delete marks while typing) | Planned | See the [roadmap](13-roadmap.md), phase 3                                                                |
+| Version history                                         | ✓       | Portable `EditorDocument` snapshots in a pluggable `VersionStore` (memory, IndexedDB, your API)          |
+| Offline                                                 | ✓       | `LocalProvider` + `y-indexeddb`. `BroadcastChannelProvider` for multi-tab                                |
 
 ## Why versions are snapshots and not Yjs snapshots
 

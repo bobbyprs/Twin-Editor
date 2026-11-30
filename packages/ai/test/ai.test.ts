@@ -1,4 +1,4 @@
-import { createEditor, type EditorInstance } from "@editor/core";
+import { createEditor, type EditorInstance } from "@nemotron/core";
 import { $getRoot } from "lexical";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {

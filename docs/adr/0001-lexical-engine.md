@@ -14,7 +14,7 @@ Use **Lexical** (MIT, Meta), currently 0.53, composed via its Extension API.
 ## Consequences
 
 - Immutable `EditorState` with incremental DOM reconciliation; small core; first-party Yjs binding, tables, lists, markdown, marks.
-- Lexical is still 0.x: we isolate it behind `@editor/core` so upgrades touch one package, and version our own document format (ADR-0002).
+- Lexical is still 0.x: we isolate it behind `@nemotron/core` so upgrades touch one package, and version our own document format (ADR-0002).
 - Node classes are fixed at construction, which motivates ADR-0003.
 
 ## Alternatives considered

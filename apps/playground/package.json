@@ -1,5 +1,5 @@
 {
-  "name": "@editor/playground",
+  "name": "@nemotron/playground",
   "private": true,
   "version": "0.0.0",
   "license": "Apache-2.0",
@@ -12,15 +12,15 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@editor/ai": "workspace:*",
-    "@editor/blocks": "workspace:*",
-    "@editor/collaboration": "workspace:*",
-    "@editor/comments": "workspace:*",
-    "@editor/core": "workspace:*",
-    "@editor/export": "workspace:*",
-    "@editor/markdown": "workspace:*",
-    "@editor/media": "workspace:*",
-    "@editor/tables": "workspace:*",
+    "@nemotron/ai": "workspace:*",
+    "@nemotron/blocks": "workspace:*",
+    "@nemotron/collaboration": "workspace:*",
+    "@nemotron/comments": "workspace:*",
+    "@nemotron/core": "workspace:*",
+    "@nemotron/export": "workspace:*",
+    "@nemotron/markdown": "workspace:*",
+    "@nemotron/media": "workspace:*",
+    "@nemotron/tables": "workspace:*",
     "mermaid": "^12.3.0",
     "yjs": "^13.6.33"
   },

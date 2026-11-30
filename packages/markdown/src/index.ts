@@ -1,10 +1,10 @@
-import { $ensureNotEmpty, createEditor, definePlugin, type EditorOptions, type EditorPlugin } from "@editor/core";
 import {
   $convertFromMarkdownString,
   $convertToMarkdownString,
   registerMarkdownShortcuts,
   type Transformer,
 } from "@lexical/markdown";
+import { $ensureNotEmpty, createEditor, definePlugin, type EditorOptions, type EditorPlugin } from "@nemotron/core";
 import { createTransformers } from "./transformers";
 
 export type { Transformer } from "@lexical/markdown";
@@ -25,7 +25,7 @@ export interface MarkdownPluginOptions {
  */
 export function markdownPlugin(options: MarkdownPluginOptions = {}): EditorPlugin {
   return definePlugin({
-    name: "@editor/markdown",
+    name: "@nemotron/markdown",
     setup(ctx) {
       const transformers = () => createTransformers(ctx.editor, options.transformers);
       ctx.registerFormat({

@@ -1,4 +1,4 @@
-import { defineBlock, escapeHtml } from "@editor/core";
+import { defineBlock, escapeHtml } from "@nemotron/core";
 import { button, el, isolate, uid } from "./dom";
 
 export interface FaqItem {

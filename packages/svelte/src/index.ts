@@ -6,11 +6,11 @@ import {
   type EditorInstance,
   type EditorOptions,
   type EditorUIOptions,
-} from "@editor/core";
+} from "@nemotron/core";
 import { type Component, mount, unmount } from "svelte";
 import { type Readable, writable } from "svelte/store";
 
-export * from "@editor/core";
+export * from "@nemotron/core";
 
 export interface EditorActionParams {
   options?: EditorOptions;

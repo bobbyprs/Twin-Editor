@@ -1,0 +1,33 @@
+# @nemotron/export
+
+Export for Twin Editor: DOCX (generated locally), PDF via the browser, standalone HTML, Markdown, JSON.
+
+Part of **[Twin Editor](https://github.com/bobbyprs/Twin-Editor)**, an open-source (Apache-2.0), self-hostable, block-based rich text editor built on [Lexical](https://lexical.dev).
+
+## Install
+
+```sh
+npm install @nemotron/export @nemotron/core
+```
+
+## Usage
+
+```ts
+import { createEditor } from "@nemotron/core";
+import { exportAs, exportPlugin } from "@nemotron/export";
+
+const editor = createEditor({ plugins: [exportPlugin()] });
+exportAs(editor, "docx", "report");
+```
+
+## Documentation
+
+- [Architecture & guides](https://github.com/bobbyprs/Twin-Editor/tree/master/docs)
+- [Plugin & Block SDK](https://github.com/bobbyprs/Twin-Editor/blob/master/docs/04-plugin-sdk.md)
+- [Public API](https://github.com/bobbyprs/Twin-Editor/blob/master/docs/11-public-api.md)
+
+> **Status:** `0.x` — APIs may change between minor versions. See the [roadmap](https://github.com/bobbyprs/Twin-Editor/blob/master/docs/13-roadmap.md).
+
+## License
+
+[Apache-2.0](https://github.com/bobbyprs/Twin-Editor/blob/master/LICENSE)

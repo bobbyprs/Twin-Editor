@@ -84,14 +84,14 @@ interface EditorInstance {
 
 ## Framework bindings
 
-| Package           | Entry points                                                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| `@editor/react`   | `useEditor`, `<EditorProvider>`, `<EditorContent>`, `<Toolbar>`, `<SlashMenu>`, `<Editor>`, `useEditorState`, `useSlashState`, `reactBlock` |
-| `@editor/vue`     | `useEditor`, `useEditorState`, `<EditorContent>`, `<Editor>` (emits `ready`/`change`), `vueBlock`                                           |
-| `@editor/svelte`  | `use:editor` action, `editorState()` store, `svelteBlock`                                                                                   |
-| `@editor/angular` | `<rte-editor>` (standalone, OnPush, runs outside the zone), `[rteEditor]` directive, `angularBlock`                                         |
+| Package             | Entry points                                                                                                                                |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `@nemotron/react`   | `useEditor`, `<EditorProvider>`, `<EditorContent>`, `<Toolbar>`, `<SlashMenu>`, `<Editor>`, `useEditorState`, `useSlashState`, `reactBlock` |
+| `@nemotron/vue`     | `useEditor`, `useEditorState`, `<EditorContent>`, `<Editor>` (emits `ready`/`change`), `vueBlock`                                           |
+| `@nemotron/svelte`  | `use:editor` action, `editorState()` store, `svelteBlock`                                                                                   |
+| `@nemotron/angular` | `<rte-editor>` (standalone, OnPush, runs outside the zone), `[rteEditor]` directive, `angularBlock`                                         |
 
-All bindings re-export `@editor/core`, so apps need a single import.
+All bindings re-export `@nemotron/core`, so apps need a single import.
 
 ## Stability policy
 

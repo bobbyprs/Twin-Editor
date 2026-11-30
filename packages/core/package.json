@@ -1,7 +1,29 @@
 {
-  "name": "@editor/core",
+  "name": "@nemotron/core",
   "version": "0.1.0",
+  "description": "Framework-agnostic, block-based rich text editor built on Lexical: plugin SDK, slash commands, tables, HTML fidelity, themes, security.",
+  "keywords": [
+    "block-editor",
+    "contenteditable",
+    "editor",
+    "lexical",
+    "rich-text-editor",
+    "twin-editor",
+    "wysiwyg"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/core#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -18,7 +40,9 @@
   },
   "files": [
     "dist",
-    "styles.css"
+    "styles.css",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -42,5 +66,7 @@
     "dompurify": "^3.5.0",
     "lexical": "^0.53.0"
   },
-  "description": "Framework-agnostic, block-based rich text editor runtime built on Lexical."
+  "publishConfig": {
+    "access": "public"
+  }
 }

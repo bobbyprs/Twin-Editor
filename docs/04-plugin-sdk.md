@@ -3,13 +3,13 @@
 ## A plugin
 
 ```ts
-import { definePlugin } from "@editor/core";
+import { definePlugin } from "@nemotron/core";
 
 export const wordGoal = (goal = 500) =>
   definePlugin({
     name: "@acme/editor-word-goal", // package-style, unique
     version: "1.0.0",
-    dependencies: ["@editor/markdown"], // loaded first, cycle-checked
+    dependencies: ["@nemotron/markdown"], // loaded first, cycle-checked
     nodes: [], // static Lexical nodes (optional)
     extensions: [], // static Lexical extensions (optional)
     setup(ctx) {
@@ -48,7 +48,7 @@ Duplicate IDs throw `DuplicateRegistrationError` with a namespacing hint. Regist
 ## Custom Block SDK
 
 ```ts
-import { defineBlock, registerBlock } from "@editor/core";
+import { defineBlock, registerBlock } from "@nemotron/core";
 
 interface JiraData {
   key: string;
@@ -96,7 +96,7 @@ The example from the brief (`component: JiraCard`) works through each binding:
 
 ```tsx
 // React
-import { reactBlock } from "@editor/react";
+import { reactBlock } from "@nemotron/react";
 registerBlock(
   editor,
   reactBlock({
@@ -152,7 +152,7 @@ ctx.registerContextToolbar({
 });
 ```
 
-`@editor/tables` registers the table toolbar (Table properties, Delete table, Insert row before/after, Delete row, Insert column before/after, Delete column). Ctrl+F9 focuses the active context toolbar.
+`@nemotron/tables` registers the table toolbar (Table properties, Delete table, Insert row before/after, Delete row, Insert column before/after, Delete column). Ctrl+F9 focuses the active context toolbar.
 
 ## Context menu contributions
 
@@ -168,7 +168,7 @@ ctx.registerMenu({
 });
 ```
 
-Built in: Link…/Open/Remove link, Image…/Remove image (core) and Cell ▸ / Row ▸ / Column ▸ / Table properties… / Delete table (`@editor/tables`). Dialogs use the exported `openDialog()` helper (accessible modal form).
+Built in: Link…/Open/Remove link, Image…/Remove image (core) and Cell ▸ / Row ▸ / Column ▸ / Table properties… / Delete table (`@nemotron/tables`). Dialogs use the exported `openDialog()` helper (accessible modal form).
 
 ## Headless UI contracts
 

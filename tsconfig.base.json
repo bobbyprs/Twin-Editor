@@ -19,7 +19,7 @@
     "resolveJsonModule": true,
     "jsx": "react-jsx",
     "paths": {
-      "@editor/*": ["./packages/*/src/index.ts"]
+      "@nemotron/*": ["./packages/*/src/index.ts"]
     }
   }
 }

@@ -1,4 +1,4 @@
-import { defineBlock, escapeHtml } from "@editor/core";
+import { defineBlock, escapeHtml } from "@nemotron/core";
 import { debounce, el, isolate, uid } from "./dom";
 
 export interface MermaidData extends Record<string, unknown> {

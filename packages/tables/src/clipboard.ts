@@ -1,4 +1,4 @@
-import { sanitizeHtml } from "@editor/core";
+import { sanitizeHtml } from "@nemotron/core";
 
 export interface GridCell {
   text: string;

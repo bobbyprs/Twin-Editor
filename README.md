@@ -4,10 +4,10 @@
 Apache-2.0. Self-hostable. Framework-agnostic. No paid tiers and no cloud dependency: every feature works offline and on your own servers.
 
 ```ts
-import { createEditor, createEditorUI } from "@editor/core";
-import { markdownPlugin } from "@editor/markdown";
-import { tablesPlugin } from "@editor/tables";
-import "@editor/core/styles.css";
+import { createEditor, createEditorUI } from "@nemotron/core";
+import { markdownPlugin } from "@nemotron/markdown";
+import { tablesPlugin } from "@nemotron/tables";
+import "@nemotron/core/styles.css";
 
 const editor = createEditor({ plugins: [markdownPlugin(), tablesPlugin()] });
 createEditorUI(editor, document.querySelector("#app")!);
@@ -29,18 +29,18 @@ editor.import("# Hello\n\nType **/** for blocks.", "markdown");
 
 ## Packages
 
-| Package                                                                                                                 | What it does                                                                                   |
-| ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| [`@editor/core`](packages/core)                                                                                         | Engine wiring, document model, plugin SDK, commands, slash menu, theming, security, vanilla UI |
-| [`@editor/markdown`](packages/markdown)                                                                                 | Import/export, live shortcuts, GFM tables, task lists, GitHub alerts, fenced blocks            |
-| [`@editor/tables`](packages/tables)                                                                                     | Formulas, Excel/Sheets paste, sort, filter, freeze, merge/split, resizing                      |
-| [`@editor/media`](packages/media)                                                                                       | Image/video/audio blocks, upload adapters, compression, crop/rotate, safe embeds               |
-| [`@editor/blocks`](packages/blocks)                                                                                     | Mermaid, Kanban, Timeline, Chart, FAQ                                                          |
-| [`@editor/ai`](packages/ai)                                                                                             | Providers, 8 writing actions, AI prompt block, redaction hook                                  |
-| [`@editor/collaboration`](packages/collaboration)                                                                       | Yjs binding, presence, cursors, offline persistence, version history                           |
-| [`@editor/comments`](packages/comments)                                                                                 | Threads anchored to text, suggestions (accept/reject), real-time store                         |
-| [`@editor/export`](packages/export)                                                                                     | DOCX (generated locally), PDF via print, standalone HTML, downloads                            |
-| [`@editor/react`](packages/react) · [`vue`](packages/vue) · [`svelte`](packages/svelte) · [`angular`](packages/angular) | Framework bindings and framework components as blocks                                          |
+| Package                                                                                                                   | What it does                                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| [`@nemotron/core`](packages/core)                                                                                         | Engine wiring, document model, plugin SDK, commands, slash menu, theming, security, vanilla UI |
+| [`@nemotron/markdown`](packages/markdown)                                                                                 | Import/export, live shortcuts, GFM tables, task lists, GitHub alerts, fenced blocks            |
+| [`@nemotron/tables`](packages/tables)                                                                                     | Formulas, Excel/Sheets paste, sort, filter, freeze, merge/split, resizing                      |
+| [`@nemotron/media`](packages/media)                                                                                       | Image/video/audio blocks, upload adapters, compression, crop/rotate, safe embeds               |
+| [`@nemotron/blocks`](packages/blocks)                                                                                     | Mermaid, Kanban, Timeline, Chart, FAQ                                                          |
+| [`@nemotron/ai`](packages/ai)                                                                                             | Providers, 8 writing actions, AI prompt block, redaction hook                                  |
+| [`@nemotron/collaboration`](packages/collaboration)                                                                       | Yjs binding, presence, cursors, offline persistence, version history                           |
+| [`@nemotron/comments`](packages/comments)                                                                                 | Threads anchored to text, suggestions (accept/reject), real-time store                         |
+| [`@nemotron/export`](packages/export)                                                                                     | DOCX (generated locally), PDF via print, standalone HTML, downloads                            |
+| [`@nemotron/react`](packages/react) · [`vue`](packages/vue) · [`svelte`](packages/svelte) · [`angular`](packages/angular) | Framework bindings and framework components as blocks                                          |
 
 ## Getting started (contributors)
 

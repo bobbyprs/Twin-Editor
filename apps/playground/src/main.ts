@@ -1,24 +1,24 @@
-import "@editor/core/styles.css";
-import "@editor/media/styles.css";
-import "@editor/ai/styles.css";
-import "@editor/blocks/styles.css";
+import "@nemotron/core/styles.css";
+import "@nemotron/media/styles.css";
+import "@nemotron/ai/styles.css";
+import "@nemotron/blocks/styles.css";
 import "./playground.css";
 
-import { type AIProvider, createAI, ollama } from "@editor/ai";
-import { blocksPlugin } from "@editor/blocks";
+import { type AIProvider, createAI, ollama } from "@nemotron/ai";
+import { blocksPlugin } from "@nemotron/blocks";
 import {
   BroadcastChannelProvider,
   type CollaborationSession,
   collaborativeEditorOptions,
   colorForUser,
   createCollaboration,
-} from "@editor/collaboration";
-import { createComments } from "@editor/comments";
-import { createEditor, createEditorUI, type EditorPlugin } from "@editor/core";
-import { type ExportFormat, exportAs, exportPlugin } from "@editor/export";
-import { markdownPlugin } from "@editor/markdown";
-import { embedHosts, mediaPlugin } from "@editor/media";
-import { tablesPlugin } from "@editor/tables";
+} from "@nemotron/collaboration";
+import { createComments } from "@nemotron/comments";
+import { createEditor, createEditorUI, type EditorPlugin } from "@nemotron/core";
+import { type ExportFormat, exportAs, exportPlugin } from "@nemotron/export";
+import { markdownPlugin } from "@nemotron/markdown";
+import { embedHosts, mediaPlugin } from "@nemotron/media";
+import { tablesPlugin } from "@nemotron/tables";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 

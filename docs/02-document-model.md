@@ -56,14 +56,14 @@ Lexical node keys are per-session, so they can't be used as identifiers. Lexical
 
 ## Formats
 
-| Format                           | Import               | Export                   | Provider           |
-| -------------------------------- | -------------------- | ------------------------ | ------------------ |
-| JSON (`EditorDocument`)          | ✓ validated          | ✓                        | core               |
-| HTML                             | ✓ sanitized first    | ✓ sanitized again        | core               |
-| Plain text                       | ✓ (line → paragraph) | ✓                        | core               |
-| Markdown (GFM + alerts + fences) | ✓                    | ✓                        | `@editor/markdown` |
-| Standalone HTML document         | —                    | ✓                        | `@editor/export`   |
-| DOCX                             | —                    | ✓ (local, no service)    | `@editor/export`   |
-| PDF                              | —                    | ✓ (browser print engine) | `@editor/export`   |
+| Format                           | Import               | Export                   | Provider             |
+| -------------------------------- | -------------------- | ------------------------ | -------------------- |
+| JSON (`EditorDocument`)          | ✓ validated          | ✓                        | core                 |
+| HTML                             | ✓ sanitized first    | ✓ sanitized again        | core                 |
+| Plain text                       | ✓ (line → paragraph) | ✓                        | core                 |
+| Markdown (GFM + alerts + fences) | ✓                    | ✓                        | `@nemotron/markdown` |
+| Standalone HTML document         | —                    | ✓                        | `@nemotron/export`   |
+| DOCX                             | —                    | ✓ (local, no service)    | `@nemotron/export`   |
+| PDF                              | —                    | ✓ (browser print engine) | `@nemotron/export`   |
 
 New formats plug in through `registerFormat({ format, export, import? })`.

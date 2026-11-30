@@ -7,7 +7,7 @@
 ```ts
 buildEditorFromExtensions(
   defineExtension({
-    name: "@editor/core",
+    name: "@nemotron/core",
     theme: lexicalThemeClasses, // stable ed-* class names
     nodes: [BlockNode, CalloutNode, ...pluginNodes],
     dependencies: [
@@ -26,7 +26,7 @@ buildEditorFromExtensions(
       }),
       HorizontalRuleExtension,
       TabIndentationExtension,
-      ...pluginExtensions, // e.g. MarkExtension from @editor/comments
+      ...pluginExtensions, // e.g. MarkExtension from @nemotron/comments
     ],
   }),
 );
@@ -68,13 +68,13 @@ The built-in commands live in `commands/builtin.ts` and are registered exactly a
 
 ## Priority map (who handles what first)
 
-| Command                           | Priority | Handler                                                                                                      |
-| --------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------ |
-| `PASTE_COMMAND`                   | CRITICAL | `@editor/tables` grid paste (only when caret is in a table), `@editor/media` auto-embed (only on empty line) |
-| `PASTE_COMMAND`                   | HIGH     | core secure paste (sanitize → validate → `$insertDataTransferForRichText`)                                   |
-| `KEY_*` (arrows/enter/tab/escape) | HIGH     | slash controller while its menu is open                                                                      |
-| `KEY_DOWN_COMMAND`                | NORMAL   | shortcut registry                                                                                            |
-| `UNDO/REDO`                       | LOW      | Yjs undo manager while collaborating, before `HistoryExtension`                                              |
+| Command                           | Priority | Handler                                                                                                          |
+| --------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------------- |
+| `PASTE_COMMAND`                   | CRITICAL | `@nemotron/tables` grid paste (only when caret is in a table), `@nemotron/media` auto-embed (only on empty line) |
+| `PASTE_COMMAND`                   | HIGH     | core secure paste (sanitize → validate → `$insertDataTransferForRichText`)                                       |
+| `KEY_*` (arrows/enter/tab/escape) | HIGH     | slash controller while its menu is open                                                                          |
+| `KEY_DOWN_COMMAND`                | NORMAL   | shortcut registry                                                                                                |
+| `UNDO/REDO`                       | LOW      | Yjs undo manager while collaborating, before `HistoryExtension`                                                  |
 
 ## Reads, updates and flushing
 

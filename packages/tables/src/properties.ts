@@ -1,12 +1,4 @@
 import {
-  $getElementStyle,
-  type DialogField,
-  type EditorInstance,
-  elementStyleState,
-  layoutTableState,
-  openDialog,
-} from "@editor/core";
-import {
   $isTableCellNode,
   $isTableNode,
   $isTableRowNode,
@@ -16,6 +8,14 @@ import {
   type TableRowNode,
 } from "@lexical/table";
 import { $findMatchingParent } from "@lexical/utils";
+import {
+  $getElementStyle,
+  type DialogField,
+  type EditorInstance,
+  elementStyleState,
+  layoutTableState,
+  openDialog,
+} from "@nemotron/core";
 import {
   $getSelection,
   $getState,

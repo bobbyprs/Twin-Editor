@@ -1,4 +1,4 @@
-/* @editor/media — consumes --ed-* tokens from @editor/core. */
+/* @nemotron/media — consumes --ed-* tokens from @nemotron/core. */
 .ed-image,
 .ed-video {
   display: flex;

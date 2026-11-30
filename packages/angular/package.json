@@ -1,7 +1,27 @@
 {
-  "name": "@editor/angular",
+  "name": "@nemotron/angular",
   "version": "0.1.0",
+  "description": "Angular bindings for Twin Editor: standalone <rte-editor> component, [rteEditor] directive and Angular components as blocks.",
+  "keywords": [
+    "angular",
+    "lexical",
+    "rich-text-editor",
+    "twin-editor",
+    "wysiwyg"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/angular#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/angular"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": false,
   "scripts": {
@@ -10,7 +30,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*"
+    "@nemotron/core": "workspace:*"
   },
   "devDependencies": {
     "@angular/common": "22.3.0",
@@ -28,6 +48,7 @@
     "@angular/common": ">=17"
   },
   "publishConfig": {
-    "directory": "dist"
+    "directory": "dist",
+    "access": "public"
   }
 }

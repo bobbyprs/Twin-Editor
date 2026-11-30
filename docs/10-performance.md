@@ -37,4 +37,4 @@ The jsdom scale test checks _model_ cost with loose bounds, which suits CI. Fram
 | Import 1M chars                                        | 395 ms     |         |
 | Command p95                                            | 0.2 ms     |         |
 
-The finding that shaped the code: `@editor/comments` originally walked the whole tree on every update. It now keeps an incremental index of marks (dirty nodes plus pruning).
+The finding that shaped the code: `@nemotron/comments` originally walked the whole tree on every update. It now keeps an incremental index of marks (dirty nodes plus pruning).

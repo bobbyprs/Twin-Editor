@@ -8,8 +8,8 @@ pnpm build  →  turbo run build  →  per package:  tsup (ESM bundle)  &&  tsc 
 ```
 
 - **ESM-only, ES2022, `sideEffects: false`** (CSS excepted), dependencies external. Apps tree-shake per export.
-- **TypeScript 7** (native compiler) for typecheck and declarations. ng-packagr needs the TS JS API, so `@editor/angular` pins TS 6 locally.
-- **Source-first development**: `tsconfig.base.json` `paths` and `vitest.shared.ts` alias `@editor/*` to `src`. Typecheck, tests and the playground never need a prior build. Build configs reset `paths`, so published declarations import `@editor/core` normally.
+- **TypeScript 7** (native compiler) for typecheck and declarations. ng-packagr needs the TS JS API, so `@nemotron/angular` pins TS 6 locally.
+- **Source-first development**: `tsconfig.base.json` `paths` and `vitest.shared.ts` alias `@nemotron/*` to `src`. Typecheck, tests and the playground never need a prior build. Build configs reset `paths`, so published declarations import `@nemotron/core` normally.
 - Turbo caches `build` (`dist/**`), `typecheck` and `test`. Set `TURBO_TOKEN`/`TURBO_TEAM` in CI for remote caching (self-hostable with `ducktors/turborepo-remote-cache`).
 
 ## Testing strategy
@@ -31,7 +31,7 @@ Rules: every bug fix lands with a regression test. Coverage is reported (`vitest
 
 ## CI/CD pipeline
 
-`.github/workflows/ci.yml` (every PR and push to `main`):
+`.github/workflows/ci.yml` (every PR and push to `master`):
 
 1. `pnpm install --frozen-lockfile` (pnpm store cached)
 2. `pnpm lint` (Biome)
@@ -39,13 +39,13 @@ Rules: every bug fix lands with a regression test. Coverage is reported (`vitest
 4. E2E + a11y: Playwright (Chromium, Firefox, WebKit) against `vite preview`
 5. Bundle size budgets (`pnpm size`) and dependency license allowlist (`pnpm licenses`: MIT, ISC, BSD, Apache-2.0, MPL-2.0)
 
-`.github/workflows/release.yml` (push to `main`): Changesets opens or updates a "Version packages" PR. Merging it publishes to npm with **provenance** (`--provenance`, OIDC) and creates GitHub releases.
+`.github/workflows/release.yml` (push to `master`): Changesets opens or updates a "Version packages" PR. Merging it publishes to npm with **provenance** (`--provenance`, OIDC) and creates GitHub releases.
 
 Also wired up: CodeQL (security-extended queries) and Dependabot (weekly, grouped).
 
 ## Versioning & releases
 
-- **Changesets, fixed mode**: all `@editor/*` packages share one version, so users never wonder about compatibility.
+- **Changesets, fixed mode**: all `@nemotron/*` packages share one version, so users never wonder about compatibility.
 - Every user-facing PR includes a changeset (`pnpm changeset`).
 - Pre-releases use `changeset pre enter next`.
 

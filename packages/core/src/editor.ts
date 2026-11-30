@@ -166,7 +166,7 @@ export function createEditor(options: EditorOptions = {}): EditorInstance {
 
   const lexical = buildEditorFromExtensions(
     defineExtension({
-      name: "@editor/core",
+      name: "@nemotron/core",
       namespace: options.namespace ?? "editor",
       theme: lexicalThemeClasses,
       nodes: [BlockNode, InlineImageNode, ...(features.callouts ? [CalloutNode] : []), ...plugins.flatMap((p) => p.nodes ?? [])],
@@ -704,7 +704,7 @@ export function createEditor(options: EditorOptions = {}): EditorInstance {
 }
 
 function hintFor(format: string): string {
-  if (format === "markdown") return "Add the plugin from @editor/markdown.";
-  if (format === "docx" || format === "pdf") return "Add the plugin from @editor/export.";
+  if (format === "markdown") return "Add the plugin from @nemotron/markdown.";
+  if (format === "docx" || format === "pdf") return "Add the plugin from @nemotron/export.";
   return "Register a FormatProvider via registerFormat().";
 }

@@ -1,7 +1,27 @@
 {
-  "name": "@editor/comments",
+  "name": "@nemotron/comments",
   "version": "0.1.0",
+  "description": "Comments and suggestions for Twin Editor: threads anchored to text, accept/reject, real-time via Yjs.",
+  "keywords": [
+    "comments",
+    "review",
+    "rich-text-editor",
+    "suggestions",
+    "twin-editor"
+  ],
   "license": "Apache-2.0",
+  "homepage": "https://github.com/bobbyprs/Twin-Editor/tree/master/packages/comments#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobbyprs/Twin-Editor.git",
+    "directory": "packages/comments"
+  },
+  "bugs": {
+    "url": "https://github.com/bobbyprs/Twin-Editor/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.js",
@@ -14,7 +34,9 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json",
@@ -23,10 +45,13 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@editor/core": "workspace:*",
+    "@nemotron/core": "workspace:*",
     "@lexical/mark": "^0.53.0",
     "@lexical/utils": "^0.53.0",
     "lexical": "^0.53.0",
     "yjs": "^13.6.33"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

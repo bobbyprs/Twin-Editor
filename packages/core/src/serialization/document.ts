@@ -35,7 +35,7 @@ export function createDocument(content: SerializedEditorState, meta?: Record<str
 export function migrateDocument(doc: EditorDocument): EditorDocument {
   if (doc.schemaVersion > DOCUMENT_SCHEMA_VERSION) {
     throw new Error(
-      `[editor] Document schema v${doc.schemaVersion} is newer than this editor (v${DOCUMENT_SCHEMA_VERSION}). Upgrade @editor/core.`,
+      `[editor] Document schema v${doc.schemaVersion} is newer than this editor (v${DOCUMENT_SCHEMA_VERSION}). Upgrade @nemotron/core.`,
     );
   }
   let current = doc;

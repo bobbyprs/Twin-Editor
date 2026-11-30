@@ -9,7 +9,7 @@ import type { Dispose, ThemeDefinition, ThemeTokens } from "../types";
  * Themes are flat token maps emitted as CSS custom properties (`--ed-*`) on
  * the editor root via the CSSOM (`style.setProperty`). No <style> tags are
  * injected, so it works under a strict `style-src 'self'` CSP. The static
- * stylesheet (`@editor/core/styles.css`) only *consumes* the variables.
+ * stylesheet (`@nemotron/core/styles.css`) only *consumes* the variables.
  */
 
 export const lightTheme: ThemeDefinition = {
