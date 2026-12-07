@@ -46,9 +46,9 @@
   },
   "dependencies": {
     "@nemotron/core": "workspace:*",
-    "@lexical/table": "^0.53.0",
-    "@lexical/utils": "^0.53.0",
-    "lexical": "^0.53.0"
+    "@lexical/table": "^0.54.0",
+    "@lexical/utils": "^0.54.0",
+    "lexical": "^0.54.0"
   },
   "publishConfig": {
     "access": "public"
