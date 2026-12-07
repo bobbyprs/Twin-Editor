@@ -47,7 +47,7 @@
   "dependencies": {
     "@nemotron/core": "workspace:*",
     "fflate": "^0.8.3",
-    "lexical": "^0.53.0"
+    "lexical": "^0.54.0"
   },
   "publishConfig": {
     "access": "public"

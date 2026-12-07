@@ -47,8 +47,8 @@
   },
   "dependencies": {
     "@nemotron/core": "workspace:*",
-    "@lexical/yjs": "^0.53.0",
-    "lexical": "^0.53.0",
+    "@lexical/yjs": "^0.54.0",
+    "lexical": "^0.54.0",
     "y-indexeddb": "^9.0.12",
     "y-protocols": "^1.0.7",
     "y-websocket": "^3.1.0",
